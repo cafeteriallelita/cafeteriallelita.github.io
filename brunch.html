@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Cafetería Lelita — Brunch</title>
+    <link rel="icon" href="Fotos/1.png" type="image/png" sizes="any" />
+    <link rel="apple-touch-icon" href="Fotos/1.png" />
+    <link rel="stylesheet" href="styles.css" />
+    <script defer src="codigo.js"></script>
+  </head>
+  <body class="page-brunch">
+    <header class="site-header">
+      <div class="header-inner">
+        <a href="index.html" class="logo" aria-label="Inicio"><img class="logo-img" src="Fotos/1.png" alt="" /></a>
+        <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="primary-nav"><span class="menu-icon" aria-hidden="true"></span></button>
+        <nav id="primary-nav" class="nav" aria-label="Navegación principal">
+          <ul class="nav-list">
+            <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+            <li class="nav-item"><a class="nav-link" href="lunch.html">Lunch</a></li>
+            <li class="nav-item"><a class="nav-link" href="infusiones.html">Infusiones</a></li>
+            <li class="nav-item"><a class="nav-link" aria-current="page" href="brunch.html">Brunch</a></li>
+            <li class="nav-item"><a class="nav-link" href="tortas.html">Tortas</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <div class="section-switcher" aria-label="Cambiar sección de la carta">
+      <div class="switcher-inner">
+        <ul class="switcher-list">
+          <li><a class="pill-link" href="lunch.html">Lunch</a></li>
+          <li><a class="pill-link" href="infusiones.html">Infusiones</a></li>
+          <li><a class="pill-link" aria-current="page" href="brunch.html">Brunch</a></li>
+          <li><a class="pill-link" href="tortas.html">Tortas</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <main class="content">
+      <section class="section-hero">
+        <div class="title-banner" aria-label="Título de sección decorado">
+          <div class="line"><span class="dot"></span><span class="rule"></span><span class="dot"></span></div>
+          <h1 class="title">Brunch</h1>
+          <div class="line"><span class="dot"></span><span class="rule"></span><span class="dot"></span></div>
+        </div>
+        <div class="section-lead-card">
+          <img class="lead-media lead-media--full-bleed" src="Fotos/Brunch.jpg" alt="Referencia de Brunch" />
+          <div class="lead-body">
+            <h2>Nuestros brunch de temporada</h2>
+            <p>Disfrutá combinaciones frescas y abundantes para acompañar a tu café.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Acordiones de Brunch -->
+      <!-- Croissants (7 opciones) -->
+      <section class="accordion" aria-labelledby="toggle-croissants">
+        <button id="toggle-croissants" class="accordion-toggle" type="button" aria-expanded="false" aria-controls="panel-croissants">Croissants</button>
+        <div id="panel-croissants" class="accordion-panel" role="region" aria-labelledby="toggle-croissants">
+          <div class="dish-list">
+            <article class="dish-card has-inset" style="--photo-position: 50% 85%; --photo-zoom: 1; --photo-shift-x: 0px; --photo-shift-y: 0px; --photo-radius: 12px; --photo-bg: rgba(247, 235, 221, 0.2);"><div class="dish-media"><img src="Fotos/comida%20brunch/croissant.jpg" alt="Croissant clásico"/></div><div class="dish-body"><h3 class="dish-name">Croissant</h3><div class="dish-price">$4.500</div></div></article>
+            <article class="dish-card no-image"><div class="dish-body"><h3 class="dish-name">Pastelera y Frutillas</h3><div class="dish-price">$7.500</div></div></article>
+            <article class="dish-card no-image"><div class="dish-body"><h3 class="dish-name">Nutella y Almendras Tostadas</h3><div class="dish-price">$8.800</div></div></article>
+            <article class="dish-card no-image"><div class="dish-body"><h3 class="dish-name">Mediterráneo</h3><p class="dish-desc">Relleno con jamón crudo, tomate y rúcula</p><div class="dish-price">$8.500</div></div></article>
+            <article class="dish-card no-image"><div class="dish-body"><h3 class="dish-name">Milano</h3><p class="dish-desc">Relleno de crema mascarpone, aromatizada con café y cerezas en almíbar</p><div class="dish-price">$9.500</div></div></article>
+            <article class="dish-card no-image"><div class="dish-body"><h3 class="dish-name">Diplomata</h3><p class="dish-desc">Rellena con crema pastelera de frutos rojos, naranjas a vivo, y frutillas frescas.</p><div class="dish-price">$9.000</div></div></article>
+            <article class="dish-card no-image"><div class="dish-body"><h3 class="dish-name">Mushroom</h3><p class="dish-desc">Salsa bechamel, espinaca, champiñones salteados y huevo poché.</p><div class="dish-price">$9.500</div></div></article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Brunch (10 opciones) -->
+      <section class="accordion" aria-labelledby="toggle-brunch-items">
+        <button id="toggle-brunch-items" class="accordion-toggle" type="button" aria-expanded="false" aria-controls="panel-brunch-items">Brunch</button>
+        <div id="panel-brunch-items" class="accordion-panel" role="region" aria-labelledby="toggle-brunch-items">
+          <div class="dish-list">
+            <article class="dish-card has-image" data-dish-type="solid"  style="--photo-position: 50% 50%; --photo-zoom: 1; --photo-shift-x: 0px; --photo-shift-y: 0px; --photo-radius: 14px; --photo-bg: rgba(247, 235, 221, 0.2);"><div class="dish-media"></div><div class="dish-body"><h3 class="dish-name">Avocado</h3><p class="dish-desc">Tostón con base de queso crema, palta, cherrys confitados, huevo pochado y brotes de soja.</p><div class="dish-price">$10.700</div></div></article>
+            <article class="dish-card has-image" style="--photo-position: 50% 50%; --photo-zoom: 1; --photo-shift-x: 0px; --photo-shift-y: 0px; --photo-radius: 14px; --photo-bg: rgba(247, 235, 221, 0.2);"><div class="dish-media"><img src="Fotos/comida%20brunch/Salmon%20toast.jpg" alt="Tostón con salmón gravlax"/></div><div class="dish-body"><h3 class="dish-name">Salmón Gravlax</h3><p class="dish-desc">Tostón con queso cremoso cítrico, salmón curado al estilo gravlax, palta laminada y huevo poché.</p><div class="dish-price">$15.500</div></div></article>
+            <article class="dish-card no-image"><div class="dish-body"><h3 class="dish-name">Huevo de Campo</h3><p class="dish-desc">Tostón con base de queso crema, huevos revueltos, y panceta ahumada.</p><div class="dish-price">$8.300</div></div></article>
+            <article class="dish-card has-image" style="--photo-position: 50% 65%; --photo-zoom: 1; --photo-shift-x: 0px; --photo-shift-y: 0px; --photo-radius: 14px; --photo-bg: rgba(247, 235, 221, 0.2);"><div class="dish-media"><img src="Fotos/comida%20brunch/croque%20madame.jpg" alt="Croque Madame con huevo a la plancha"/></div><div class="dish-body"><h3 class="dish-name">Croque Madame</h3><p class="dish-desc">Torre de brioche dorado con jamón, queso, salsa bechamel y huevo a la plancha.</p><div class="dish-price">$12.800</div></div></article>
+            <article class="dish-card no-image"><div class="dish-body"><h3 class="dish-name">Baguel Lelita</h3><p class="dish-desc">Baguel de sésamo, con base de queso crema, palta, huevo revuelto, y panceta ahumada.</p><div class="dish-price">$11.000</div></div></article>
+            <article class="dish-card no-image"><div class="dish-body"><h3 class="dish-name">Lelita</h3><p class="dish-desc">Sándwich de pan ciabatta, rociado con oliva relleno con jamón, queso, tomate, rúcula y salsa Lelita.</p><div class="dish-price">$9.500</div></div></article>
+            <article class="dish-card no-image"><div class="dish-body"><h3 class="dish-name">Tostadas Masa Madre/Integral</h3><p class="dish-desc">Pan de masa madre, con casuela de queso crema y mermelada de la casa.</p><div class="dish-price">$5.700</div></div></article>
+            <article class="dish-card no-image"><div class="dish-body"><h3 class="dish-name">Tostado Mixto</h3><p class="dish-desc">Tostado de Jamón y Queso, en pan árabe (Podés pedirlo con la salsa Lelita).</p><div class="dish-price">$9.900</div></div></article>
+            <article class="dish-card no-image"><div class="dish-body"><h3 class="dish-name">Yogurt con Granola</h3><p class="dish-desc">Yogurt natural endulzado con variedad de frutas de estación y granola de la casa.</p><div class="dish-price">$9.000</div></div></article>
+            <article class="dish-card no-image"><div class="dish-body"><h3 class="dish-name">Salmón Baguel</h3><p class="dish-desc">Baguel con base de queso cremoso cítrico, salmón curado, palta y huevo poché.</p><div class="dish-price">$16.500</div></div></article>
+            <article class="dish-card no-image"><div class="dish-body"><h3 class="dish-name">Costero</h3><p class="dish-desc">Sándwich en pan brioche con paté de pesca, huevo cocido y tomates cherrys.</p><div class="dish-price">$12.500</div></div></article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Cookies (4 opciones) -->
+      <section class="accordion" aria-labelledby="toggle-cookies">
+        <button id="toggle-cookies" class="accordion-toggle" type="button" aria-expanded="false" aria-controls="panel-cookies">Cookies</button>
+        <div id="panel-cookies" class="accordion-panel" role="region" aria-labelledby="toggle-cookies">
+          <div class="dish-list">
+            <article class="dish-card has-inset" style="--photo-position: 50% 65%; --photo-zoom: 1; --photo-shift-x: 0px; --photo-shift-y: 0px; --photo-radius: 12px; --photo-bg: rgba(247, 235, 221, 0.2);"><div class="dish-media"><img src="Fotos/comida%20brunch/cookies.jpg" alt="Cookie de vainilla y Nutella"/></div><div class="dish-body"><h3 class="dish-name">Vainilla y Nutella</h3><div class="dish-price">$6.500</div></div></article>
+            <article class="dish-card has-inset" style="--photo-position: 50% 65%; --photo-zoom: 1; --photo-shift-x: 0px; --photo-shift-y: 0px; --photo-radius: 12px; --photo-bg: rgba(247, 235, 221, 0.2);"><div class="dish-media"><img src="Fotos/comida%20brunch/cookies.jpg" alt="Cookie red velvet"/></div><div class="dish-body"><h3 class="dish-name">Red Velvet</h3><div class="dish-price">$6.500</div></div></article>
+            <article class="dish-card has-inset" style="--photo-position: 50% 65%; --photo-zoom: 1; --photo-shift-x: 0px; --photo-shift-y: 0px; --photo-radius: 12px; --photo-bg: rgba(247, 235, 221, 0.2);"><div class="dish-media"><img src="Fotos/comida%20brunch/cookies.jpg" alt="Cookie de chocolate y dulce de leche"/></div><div class="dish-body"><h3 class="dish-name">Chocolate y Dulce de Leche</h3><div class="dish-price">$6.500</div></div></article>
+            <article class="dish-card has-inset" style="--photo-position: 50% 65%; --photo-zoom: 1; --photo-shift-x: 0px; --photo-shift-y: 0px; --photo-radius: 12px; --photo-bg: rgba(247, 235, 221, 0.2);"><div class="dish-media"><img src="Fotos/comida%20brunch/cookies.jpg" alt="Cookie de pistacho y chocolate blanco"/></div><div class="dish-body"><h3 class="dish-name">Pistacho y Chocolate Blanco</h3><div class="dish-price">$6.500</div></div></article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Bakery (14 opciones) -->
+      <section class="accordion" aria-labelledby="toggle-bakery">
+        <button id="toggle-bakery" class="accordion-toggle" type="button" aria-expanded="false" aria-controls="panel-bakery">Bakery</button>
+        <div id="panel-bakery" class="accordion-panel" role="region" aria-labelledby="toggle-bakery">
+          <div class="dish-list">
+            <article class="dish-card no-image"><div class="dish-body"><h3 class="dish-name">Alfajor de Maicena</h3><div class="dish-price">$5.000</div></div></article>
+            <article class="dish-card has-inset" style="--photo-position: 50% 64%; --photo-zoom: 1; --photo-shift-x: 0px; --photo-shift-y: 0px; --photo-radius: 12px; --photo-bg: rgba(247, 235, 221, 0.2);"><div class="dish-media"><img src="Fotos/comida%20brunch/Alfajor%20de%20pistacho.jpg" alt="Alfajor de pistacho"/></div><div class="dish-body"><h3 class="dish-name">Alfajor de Pistacho</h3><p class="dish-desc">Relleno con chocolate blanco, pistacho y un corazón de frambuesa.</p><div class="dish-price">$5.700</div></div></article>
+            <article class="dish-card no-image"><div class="dish-body"><h3 class="dish-name">Alfajor de Almendras</h3><div class="dish-price">$4.000</div></div></article>
+            <article class="dish-card no-image"><div class="dish-body"><h3 class="dish-name">Alfajor de Chocolate</h3><div class="dish-price">$3.700</div></div></article>
+            <article class="dish-card has-inset" style="--photo-position: 50% 50%; --photo-zoom: 1; --photo-shift-x: 0px; --photo-shift-y: 0px; --photo-radius: 12px; --photo-bg: rgba(247, 235, 221, 0.2);"><div class="dish-media"><img src="Fotos/comida%20brunch/budin%20marmolado.jpg" alt="Budín marmolado"/></div><div class="dish-body"><h3 class="dish-name">Budín Marmolado</h3><div class="dish-price">$5.000</div></div></article>
+            <article class="dish-card has-inset" style="--photo-position: 50% 50%; --photo-zoom: 1; --photo-shift-x: 0px; --photo-shift-y: 0px; --photo-radius: 12px; --photo-bg: rgba(247, 235, 221, 0.2);"><div class="dish-media"><img src="Fotos/comida%20brunch/budin%20de%20limon%20y%20arandanos.jpg" alt="Budín de limón y arándanos"/></div><div class="dish-body"><h3 class="dish-name">Budín de Limón y Arándanos</h3><div class="dish-price">$5.000</div></div></article>
+            <article class="dish-card has-inset" style="--photo-position: 50% 50%; --photo-zoom: 1; --photo-shift-x: 0px; --photo-shift-y: 0px; --photo-radius: 12px; --photo-bg: rgba(247, 235, 221, 0.2);"><div class="dish-media"><img src="Fotos/comida%20brunch/budin%20de%20banana%20y%20nuez.jpg" alt="Budín de banana y nuez"/></div><div class="dish-body"><h3 class="dish-name">Budín de Banana y Nuez</h3><div class="dish-price">$5.000</div></div></article>
+            <article class="dish-card no-image"><div class="dish-body"><h3 class="dish-name">Pan de Chocolate</h3><div class="dish-price">$5.600</div></div></article>
+            <article class="dish-card has-inset" style="--photo-position: 50% 57%; --photo-zoom: 1; --photo-shift-x: 0px; --photo-shift-y: 0px; --photo-radius: 12px; --photo-bg: rgba(247, 235, 221, 0.2);"><div class="dish-media"><img src="Fotos/comida%20brunch/roll%20de%20canela.jpg" alt="Roll de canela"/></div><div class="dish-body"><h3 class="dish-name">Roll de Manzana/ Canela</h3><div class="dish-price">$5.500</div></div></article>
+            <article class="dish-card no-image"><div class="dish-body"><h3 class="dish-name">Medialuna</h3><div class="dish-price">$1.700</div></div></article>
+            <article class="dish-card has-inset" style="--photo-position: 50% 95%; --photo-zoom: 1; --photo-shift-x: 0px; --photo-shift-y: 0px; --photo-radius: 12px; --photo-bg: rgba(247, 235, 221, 0.2);"><div class="dish-media"><img src="Fotos/comida%20brunch/scon%20de%20arandanos.jpg" alt="Scon de arándanos"/></div><div class="dish-body"><h3 class="dish-name">Scon de Arándanos</h3><div class="dish-price">$6.000</div></div></article>
+            <article class="dish-card has-inset" style="--photo-position: 50% 62%; --photo-zoom: 1; --photo-shift-x: 0px; --photo-shift-y: 0px; --photo-radius: 12px; --photo-bg: rgba(247, 235, 221, 0.2);"><div class="dish-media"><img src="Fotos/comida%20brunch/scon%20de%20parmesano.jpg" alt="Scon de parmesano"/></div><div class="dish-body"><h3 class="dish-name">Scon de Parmesano</h3><div class="dish-price">$6.200</div></div></article>
+            <article class="dish-card has-inset" style="--photo-position: 50% 65%; --photo-zoom: 1; --photo-shift-x: 0px; --photo-shift-y: 0px; --photo-radius: 12px; --photo-bg: rgba(247, 235, 221, 0.2);"><div class="dish-media"><img src="Fotos/comida%20brunch/dolci%20de%20pistacho.jpg" alt="Dolci de pistacho"/></div><div class="dish-body"><h3 class="dish-name">Dolci de Pistacho</h3><p class="dish-desc">Masa quebrada de cacao amargo, con ganache de pistacho, y frambuesa</p><div class="dish-price">$4.500</div></div></article>
+            <article class="dish-card no-image"><div class="dish-body"><h3 class="dish-name">Chipa</h3><div class="dish-price">$2.800</div></div></article>
+            <article class="dish-card no-image"><div class="dish-body"><h3 class="dish-name">Chipa Relleno</h3><p class="dish-desc">Albahaca, queso crema, aceituna, alcaparra, tomate cherry confitado y ralladura de limón.</p><div class="dish-price">$4.000</div></div></article>
+          </div>
+        </div>
+      </section>
+
+
+      <!-- Postres (según imagen) -->
+      <section class="accordion" aria-labelledby="toggle-postres-brunch">
+        <button id="toggle-postres-brunch" class="accordion-toggle" type="button" aria-expanded="false" aria-controls="panel-postres-brunch">Postres</button>
+        <div id="panel-postres-brunch" class="accordion-panel" role="region" aria-labelledby="toggle-postres-brunch">
+          <div class="dish-list">
+            <article class="dish-card no-image"><div class="dish-body"><h3 class="dish-name">Tiramisú</h3><div class="dish-price">$5.000</div></div></article>
+            <article class="dish-card no-image"><div class="dish-body"><h3 class="dish-name">Budín Parissino</h3><p class="dish-desc">Con dulce de leche y crema.</p><div class="dish-price">$4.000</div></div></article>
+            <article class="dish-card no-image"><div class="dish-body"><h3 class="dish-name">Brownie con helado</h3><p class="dish-desc">Los sabores de helado son: crema americana, súper dulce de leche y mascarpone.</p><div class="dish-price">$5.500</div></div></article>
+            <article class="dish-card has-inset" style="--photo-position: 50% 41%; --photo-zoom: 1; --photo-shift-x: 0px; --photo-shift-y: 0px; --photo-radius: 12px; --photo-bg: rgba(247, 235, 221, 0.2);"><div class="dish-media"><img src="Fotos/comida%20brunch/crumble%20de%20manzana.jpg" alt="Crumble de manzana con helado"/></div><div class="dish-body"><h3 class="dish-name">Crumble de manzana c/ crema o helado</h3><p class="dish-desc">Servido calentito.</p><div class="dish-price">$6.700</div></div></article>
+          </div>
+        </div>
+      </section>
+
+      
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <img src="Fotos/1.png" alt="Cafetería Lelita" class="footer-logo" />
+        </div>
+        <div class="footer-hours" aria-label="Horarios de atención">
+          <h2 class="footer-heading">Horarios</h2>
+          <p>Lunes a viernes de 8 a 20 hrs</p>
+          <p>Sábados y domingos de 9 a 20 hrs</p>
+        </div>
+        <div class="footer-social" aria-label="Redes sociales">
+          <p class="footer-social-title">Seguinos también en nuestras redes sociales</p>
+          <div class="social-links" role="list">
+            <a class="social-link" href="https://www.instagram.com/lelitacafe/" target="_blank" rel="noopener noreferrer" aria-label="Instagram de Lelita">
+              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path d="M7 3h10a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V7a4 4 0 0 1 4-4zm0 2a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2H7zm5 3.5A4.5 4.5 0 1 1 7.5 13 4.5 4.5 0 0 1 12 8.5zm0 2A2.5 2.5 0 1 0 14.5 13 2.5 2.5 0 0 0 12 10.5zm5.35-4.35a1.15 1.15 0 1 1-1.15-1.15 1.15 1.15 0 0 1 1.15 1.15z"></path>
+              </svg>
+            </a>
+            <a class="social-link" href="https://www.tiktok.com/@lelitacafe" target="_blank" rel="noopener noreferrer" aria-label="TikTok de Lelita">
+              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path d="M16.25 6.4c1.04 0.8 2.3 1.27 3.62 1.28v2.6a6.6 6.6 0 0 1-3.82-1.22v5.5a5.25 5.25 0 1 1-5.25-5.25c0.27 0 0.54 0.02 0.8 0.07v2.6a2.65 2.65 0 1 0 1.68 2.48V3.5h2.97c0.08 1.07 0.61 2.04 1.5 2.9z"></path>
+              </svg>
+            </a>
+          </div>
+        </div>
+        <div class="footer-meta">
+          <p>Carta digital hecha por <span class="footer-credit">De Caso Marketing</span></p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

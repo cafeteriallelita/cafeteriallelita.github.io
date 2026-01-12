@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="es">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<title>Cafetería Lelita — Carta Digital</title>
+		<link rel="icon" href="Fotos/1.png" type="image/png" sizes="any" />
+		<link rel="apple-touch-icon" href="Fotos/1.png" />
+		<link rel="stylesheet" href="styles.css" />
+		<script defer src="codigo.js"></script>
+	</head>
+	<body class="page-home">
+		<header class="site-header">
+			<div class="header-inner">
+				<!-- Logo (izquierda) -->
+				<a href="index.html" class="logo" aria-label="Inicio">
+					<img class="logo-img" src="Fotos/1.png" alt="" />
+				</a>
+
+				<!-- Botón menú (mobile) -->
+				<button
+					class="menu-toggle"
+					aria-label="Abrir menú"
+					aria-expanded="false"
+					aria-controls="primary-nav"
+				>
+					<span class="menu-icon" aria-hidden="true"></span>
+				</button>
+
+				<!-- Navegación principal -->
+				<nav id="primary-nav" class="nav" aria-label="Navegación principal">
+					<ul class="nav-list">
+						<li class="nav-item"><a class="nav-link" aria-current="page" href="index.html">Inicio</a></li>
+						<li class="nav-item"><a class="nav-link" href="lunch.html">Lunch</a></li>
+						<li class="nav-item"><a class="nav-link" href="infusiones.html">Infusiones</a></li>
+						<li class="nav-item"><a class="nav-link" href="brunch.html">Brunch</a></li>
+						<li class="nav-item"><a class="nav-link" href="tortas.html">Tortas</a></li>
+					</ul>
+				</nav>
+			</div>
+		</header>
+
+		<main class="content">
+			<section id="inicio" class="video-hero" aria-label="Video de presentación">
+				<div class="video-frame" aria-hidden="true"></div>
+				<figure class="video-container">
+					<h2 class="video-heading">Gracias por elegir Lelita</h2>
+					<video class="hero-video"
+						playsinline
+						autoplay
+						muted
+						loop
+						aria-label="Presentación de Cafetería Lelita"
+						poster="Fotos/Cafes.jpg">
+						<!-- Reemplazar src cuando subas tu video -->
+						<source src="Fotos/LELITA.mp4" type="video/mp4" />
+						Tu navegador no soporta video HTML5.
+					</video>
+				</figure>
+
+			</section>
+
+				<section class="wave-divider" aria-hidden="true">
+					<div class="wave-divider__cup" aria-hidden="true">
+						<dotlottie-wc
+							src="https://lottie.host/49018c24-b95c-4a64-aafe-b4b73885d160/ebmFpzZJ2Y.lottie"
+							class="wave-divider__cup-animation"
+							autoplay
+							loop
+						></dotlottie-wc>
+					</div>
+					<div class="wave-divider__canvas">
+					<svg
+						class="wave-divider__svg"
+						viewBox="0 0 1440 320"
+						preserveAspectRatio="none"
+						focusable="false"
+						role="presentation"
+					>
+						<rect class="wave-divider__background" width="1440" height="320"></rect>
+						<path
+							class="wave-divider__base"
+							d="M0 280 C 240 260 480 300 720 280 C 960 260 1200 300 1440 288 L 1440 320 L 0 320 Z"
+						></path>
+						<path
+							class="wave-divider__line wave-divider__line--dark"
+							d="M0 280 C 240 260 480 300 720 280 C 960 260 1200 300 1440 288"
+							transform="translate(0,-18)"
+						></path>
+						<path
+							class="wave-divider__line wave-divider__line--primary"
+							d="M0 280 C 240 260 480 300 720 280 C 960 260 1200 300 1440 288"
+							transform="translate(0,-46)"
+						></path>
+						<path
+							class="wave-divider__line wave-divider__line--cream"
+							d="M0 280 C 240 260 480 300 720 280 C 960 260 1200 300 1440 288"
+							transform="translate(0,-72)"
+						></path>
+						<path
+							class="wave-divider__line wave-divider__line--light"
+							d="M0 280 C 240 260 480 300 720 280 C 960 260 1200 300 1440 288"
+							transform="translate(0,-98)"
+						></path>
+					</svg>
+				</div>
+			</section>
+
+			<section class="photo-gallery" aria-label="Galería de momentos en Lelita">
+				<div
+					class="gallery-frame"
+					data-gallery
+					data-gallery-folder="Fotos/Galeria Lleita"
+					data-gallery-files="secuencua%20medialuna%201.jpg,secuencua%20medialuna%202.jpg,secuencua%20medialuna%203.jpg,secuencua%20medialuna%204.jpg,secuencua%20medialuna%205.jpg,secuencua%20medialuna%206.jpg,secuencua%20medialuna%207.jpg,_K1A4470.jpg,_K1A4523.jpg,_K1A4526.jpg,_K1A4557.jpg,_K1A7970.jpg,_K1A7994.jpg,_K1A7998.jpg,_K1A8027.jpg,_K1A8048.jpg,_K1A8055.jpg,_K1A8062.jpg,_K1A8071.jpg,_K1A8095.jpg,_K1A8104.jpg,_K1A8122.jpg,../canelones.jpg"
+					data-gallery-start="_K1A8055.jpg"
+					data-gallery-alts="Secuencia de medialuna 1,Secuencia de medialuna 2,Secuencia de medialuna 3,Secuencia de medialuna 4,Secuencia de medialuna 5,Secuencia de medialuna 6,Secuencia de medialuna 7,Barista sirviendo latte,Detalle de café y leche,Barra de café en Lelita,Hermanos en la barra,Plato dulce con frutas,Detrás de escena en la cocina,Pareja disfrutando café,Detalle de croissants,Amigos brindando,Postre con frutos rojos,Brindis con capuchinos,Café filtrado en mesa,Brunch familiar,Cafetera en acción,Panadería artesanal,Equipo de Lelita trabajando,Clientes en el patio,Detalle de mano sirviendo café,Experiencia Lelita,Canelones gratinados"
+					tabindex="0"
+				>
+					<div class="gallery-viewport">
+						<ul class="gallery-track" data-gallery-track></ul>
+					</div>
+					<button class="gallery-control gallery-control--prev" type="button" aria-label="Foto anterior" data-gallery-prev>
+						<span aria-hidden="true">&#8592;</span>
+					</button>
+					<button class="gallery-control gallery-control--next" type="button" aria-label="Foto siguiente" data-gallery-next>
+						<span aria-hidden="true">&#8594;</span>
+					</button>
+				</div>
+			</section>
+
+			<!-- Sobre nosotros -->
+			<section class="section-hero section-hero--about" aria-label="Sobre nosotros">
+				<div class="title-banner" aria-label="Título de sección decorado">
+					<div class="line"><span class="dot"></span><span class="rule"></span><span class="dot"></span></div>
+					<h1 class="title">Sobre nosotros</h1>
+					<div class="line"><span class="dot"></span><span class="rule"></span><span class="dot"></span></div>
+				</div>
+				<div class="section-lead-card lead-card--text-only">
+					<div class="lead-body">
+						<p><strong>LELITA nació en 2023</strong> como el <strong>sueño de tres hermanos y su padre</strong>, inspirados en la <strong>cocina de su abuela, Lelita</strong>. Crecimos alrededor de sus recetas, de la mesa compartida y de ese sabor casero que siempre reunía a todos.</p>
+						<div class="about-beans" aria-hidden="true">
+							<dotlottie-wc
+								src="https://lottie.host/9af36a68-f289-4180-b750-cff3d2331d6b/2Z3l10Y0gi.lottie"
+								class="about-beans__animation"
+								autoplay
+								loop
+							></dotlottie-wc>
+						</div>
+						<p>Hoy transformamos ese recuerdo en una <strong>cafetería moderna</strong>, donde el <strong>buen café, el brunch y los almuerzos</strong> se preparan con la misma dedicación: <strong>comer rico, sin apuro y como en casa</strong>.</p>
+					</div>
+				</div>
+			</section>
+
+			<section class="location-section" aria-label="Ubicación de Cafetería Lelita">
+				<div class="location-card">
+					<h2 class="location-heading">Nuestra ubicación</h2>
+					<p class="location-text">Aráoz 1186, Cdad. Autónoma de Buenos Aires, Argentina.</p>
+					<a
+						class="location-link"
+						href="https://maps.app.goo.gl/njVwA4PhdWwvGe7z6"
+						target="_blank"
+						rel="noopener noreferrer"
+						aria-label="Ver ubicación de Cafetería Lelita en Google Maps"
+					>
+						<span class="location-icon" aria-hidden="true">
+							<svg viewBox="0 0 24 24" focusable="false" aria-hidden="true">
+								<path d="M12 2.5a6.5 6.5 0 0 0-6.5 6.5c0 4.34 5.18 10.2 5.4 10.42l1.1 1.18 1.1-1.18c0.22-0.22 5.4-6.08 5.4-10.42A6.5 6.5 0 0 0 12 2.5zm0 9.1a2.6 2.6 0 1 1 0-5.2 2.6 2.6 0 0 1 0 5.2z"></path>
+							</svg>
+						</span>
+						<span>Ver en Google Maps</span>
+					</a>
+				</div>
+			</section>
+
+			<script src="https://unpkg.com/@lottiefiles/dotlottie-wc@0.8.11/dist/dotlottie-wc.js" type="module"></script>
+		</main>
+
+		<footer class="site-footer">
+			<div class="footer-inner">
+				<div class="footer-brand">
+					<img src="Fotos/1.png" alt="Cafetería Lelita" class="footer-logo" />
+				</div>
+				<div class="footer-hours" aria-label="Horarios de atención">
+					<h2 class="footer-heading">Horarios</h2>
+					<p>Lunes a viernes de 8 a 20 hrs</p>
+					<p>Sábados y domingos de 9 a 20 hrs</p>
+				</div>
+				<div class="footer-social" aria-label="Redes sociales">
+					<p class="footer-social-title">Seguinos también en nuestras redes sociales</p>
+					<div class="social-links" role="list">
+						<a class="social-link" href="https://www.instagram.com/lelitacafe/" target="_blank" rel="noopener noreferrer" aria-label="Instagram de Lelita">
+							<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+								<path d="M7 3h10a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V7a4 4 0 0 1 4-4zm0 2a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2H7zm5 3.5A4.5 4.5 0 1 1 7.5 13 4.5 4.5 0 0 1 12 8.5zm0 2A2.5 2.5 0 1 0 14.5 13 2.5 2.5 0 0 0 12 10.5zm5.35-4.35a1.15 1.15 0 1 1-1.15-1.15 1.15 1.15 0 0 1 1.15 1.15z"></path>
+							</svg>
+						</a>
+						<a class="social-link" href="https://www.tiktok.com/@lelitacafe" target="_blank" rel="noopener noreferrer" aria-label="TikTok de Lelita">
+							<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+								<path d="M16.25 6.4c1.04 0.8 2.3 1.27 3.62 1.28v2.6a6.6 6.6 0 0 1-3.82-1.22v5.5a5.25 5.25 0 1 1-5.25-5.25c0.27 0 0.54 0.02 0.8 0.07v2.6a2.65 2.65 0 1 0 1.68 2.48V3.5h2.97c0.08 1.07 0.61 2.04 1.5 2.9z"></path>
+							</svg>
+						</a>
+					</div>
+				</div>
+				<div class="footer-meta">
+					<p>Carta digital hecha por <span class="footer-credit">De Caso Marketing</span></p>
+				</div>
+			</div>
+		</footer>
+	</body>
+</html>

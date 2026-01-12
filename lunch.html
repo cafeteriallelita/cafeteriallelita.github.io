@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Cafetería Lelita — Lunch</title>
+    <link rel="icon" href="Fotos/1.png" type="image/png" sizes="any" />
+    <link rel="apple-touch-icon" href="Fotos/1.png" />
+    <link rel="stylesheet" href="styles.css" />
+    <script defer src="codigo.js"></script>
+  </head>
+  <body class="page-lunch">
+    <header class="site-header">
+      <div class="header-inner">
+        <a href="index.html" class="logo" aria-label="Inicio"><img class="logo-img" src="Fotos/1.png" alt="" /></a>
+        <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="primary-nav"><span class="menu-icon" aria-hidden="true"></span></button>
+        <nav id="primary-nav" class="nav" aria-label="Navegación principal">
+          <ul class="nav-list">
+            <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+            <li class="nav-item"><a class="nav-link" aria-current="page" href="lunch.html">Lunch</a></li>
+            <li class="nav-item"><a class="nav-link" href="infusiones.html">Infusiones</a></li>
+            <li class="nav-item"><a class="nav-link" href="brunch.html">Brunch</a></li>
+            <li class="nav-item"><a class="nav-link" href="tortas.html">Tortas</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <div class="section-switcher" aria-label="Cambiar sección de la carta">
+      <div class="switcher-inner">
+        <ul class="switcher-list">
+          <li><a class="pill-link" aria-current="page" href="lunch.html">Lunch</a></li>
+          <li><a class="pill-link" href="infusiones.html">Infusiones</a></li>
+          <li><a class="pill-link" href="brunch.html">Brunch</a></li>
+          <li><a class="pill-link" href="tortas.html">Tortas</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <main class="content">
+      <section class="section-hero">
+        <div class="title-banner" aria-label="Título de sección decorado">
+          <div class="line"><span class="dot"></span><span class="rule"></span><span class="dot"></span></div>
+          <h1 class="title">Lunch</h1>
+          <div class="line"><span class="dot"></span><span class="rule"></span><span class="dot"></span></div>
+        </div>
+        <div class="section-lead-card">
+          <img class="lead-media lead-media--full-bleed" src="Fotos/lunch%20presentacion.jpg" alt="Presentación de Lunch" />
+          <div class="lead-body">
+            <h2>Nuestros almuerzos de temporada</h2>
+            <p>Platos caseros con guarniciones frescas. </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Sección desplegable: Lunch (13 platos) -->
+      <section class="accordion" aria-labelledby="toggle-brunch">
+        <button
+          id="toggle-brunch"
+          class="accordion-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="panel-brunch"
+        >
+          Lunch
+        </button>
+        <div id="panel-brunch" class="accordion-panel" role="region" aria-labelledby="toggle-brunch">
+          <div class="dish-list">
+            <article class="dish-card no-image" data-dish-type="solid"  data-image-alt="Suprema con guarnición"><div class="dish-body"><h3 class="dish-name">Suprema</h3><p class="dish-desc">Pechuga de pollo rebozada y dorada, con guarnición del día o fritas.</p><div class="dish-price">$12.500</div></div></article>
+            <article class="dish-card no-image"><div class="dish-body"><h3 class="dish-name">Milanesa Napolitana</h3><p class="dish-desc">Milanesa dorada con salsa de tomate, jamón y queso gratinado, con guarnición del día o fritas.</p><div class="dish-price">$13.500</div></div></article>
+            <article class="dish-card has-image" style="--photo-position: 50% 50%; --photo-zoom: 1; --photo-shift-x: 0px; --photo-shift-y: 0px; --photo-radius: 14px; --photo-bg: rgba(247, 235, 221, 0.2);">
+              <div class="dish-media"><img src="Fotos/Lunch%20comidas/Canelon%20mixto.jpg" alt="Canelones mixtos gratinados con queso" /></div>
+              <div class="dish-body"><h3 class="dish-name">Canelón Mixto</h3><p class="dish-desc">De verdura o pollo, gratinado con queso fundido. Salsa mixta, filetto o salsa blanca.</p><div class="dish-price">$11.000</div></div>
+            </article>
+            <article class="dish-card no-image"><div class="dish-body"><h3 class="dish-name">Milanesa de Berenjena</h3><div class="dish-price">$10.500</div></div></article>
+            <article class="dish-card no-image"><div class="dish-body"><h3 class="dish-name">Medallón de Lenteja</h3><p class="dish-desc">Gratinado de lentejas especiado con muzzarella y queso azul.</p><div class="dish-price">$10.500</div></div></article>
+            <article class="dish-card no-image"><div class="dish-body"><h3 class="dish-name">Papas Crunch</h3><p class="dish-desc">Papas crocantes con panceta dorada.</p><div class="dish-price">$8.500</div></div></article>
+            <article class="dish-card no-image"><div class="dish-body"><h3 class="dish-name">Picada para 2</h3><p class="dish-desc">Jamón crudo, 3 tipos de quesos, bastones de muzzarella, jamón cocido, maní, aceitunas y tostadas.</p><div class="dish-price">$9.500</div></div></article>
+            <article class="dish-card no-image"><div class="dish-body"><h3 class="dish-name">Sándwich de Pollo</h3><p class="dish-desc">Pollo grillado, tomate, queso danbo, rúcula en pan ciabatta con aceite de oliva.</p><div class="dish-price">$11.000</div></div></article>
+            <article class="dish-card no-image"><div class="dish-body"><h3 class="dish-name">Omelette</h3><p class="dish-desc">Jamón, queso, tomate y rúcula.</p><div class="dish-price">$9.500</div></div></article>
+            <article class="dish-card no-image"><div class="dish-body"><h3 class="dish-name">Omelette Vegetal</h3><p class="dish-desc">Cebolla, espinaca, champiñones y queso tybo.</p><div class="dish-price">$9.000</div></div></article>
+            <article class="dish-card no-image"><div class="dish-body"><h3 class="dish-name">Tarta de Pollo y Puerro</h3><div class="dish-price">$9.000</div></div></article>
+            <article class="dish-card no-image"><div class="dish-body"><h3 class="dish-name">Tarta Cabutia y Muzzarella</h3><div class="dish-price">$9.000</div></div></article>
+            <article class="dish-card no-image"><div class="dish-body"><h3 class="dish-name">Tarta de Panceta y champiñones</h3><div class="dish-price">$9.000</div></div></article>
+            <article class="dish-card no-image"><div class="dish-body"><h3 class="dish-name">Tarta de Capresse</h3><div class="dish-price">$9.000</div></div></article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Sección desplegable: Ensaladas (6 platos) -->
+      <section class="accordion" aria-labelledby="toggle-ensaladas">
+        <button
+          id="toggle-ensaladas"
+          class="accordion-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="panel-ensaladas"
+        >
+          Ensaladas
+        </button>
+        <div id="panel-ensaladas" class="accordion-panel" role="region" aria-labelledby="toggle-ensaladas">
+          <div class="dish-list">
+            <article class="dish-card has-image" style="--photo-position: 50% 63%; --photo-zoom: 1; --photo-shift-x: 0px; --photo-shift-y: 0px; --photo-radius: 14px; --photo-bg: rgba(247, 235, 221, 0.2);">
+              <div class="dish-media"><img src="Fotos/Lunch%20comidas/chiken%20mashroom.jpg" alt="Ensalada Chicken Mushroom con pollo, palta y portobellos" /></div>
+              <div class="dish-body"><h3 class="dish-name">Chicken Mushroom</h3><p class="dish-desc">Pollo grillado, palta, rúcula, tomate cherry, espinaca, portobello y queso en hebras.</p><div class="dish-price">$11.000</div></div>
+            </article>
+            <article class="dish-card no-image"><div class="dish-body"><h3 class="dish-name">Mediterránea</h3><p class="dish-desc">Aceitunas, mix de verdes, tomate cherry, cebolla morada, zucchini, queso danbo, huevo.</p><div class="dish-price">$12.000</div></div></article>
+            <article class="dish-card has-image" style="--photo-position: 50% 62%; --photo-zoom: 1; --photo-shift-x: 0px; --photo-shift-y: 0px; --photo-radius: 14px; --photo-bg: rgba(247, 235, 221, 0.2);">
+              <div class="dish-media"><img src="Fotos/Lunch%20comidas/ensalada%20capuccina.jpg" alt="Ensalada Capuccina con lechuga, queso sardo y huevo mollet" /></div>
+              <div class="dish-body"><h3 class="dish-name">Capuccina</h3><p class="dish-desc">Lechuga capuccina, queso sardo, huevo mollet, cebolla, vinagreta, miel y aceite de oliva.</p><div class="dish-price">$12.000</div></div>
+            </article>
+            <article class="dish-card no-image"><div class="dish-body"><h3 class="dish-name">Lelita</h3><p class="dish-desc">Rúcula, jamón crudo, uvas y queso sardo.</p><div class="dish-price">$12.000</div></div></article>
+            <article class="dish-card no-image"><div class="dish-body"><h3 class="dish-name">Atún</h3><p class="dish-desc">Mix de verdes, atún, choclo, cebolla morada, tomate cherry, zanahoria rallada.</p><div class="dish-price">$12.000</div></div></article>
+            <article class="dish-card no-image"><div class="dish-body"><h3 class="dish-name">Caesar</h3><p class="dish-desc">Lechuga francesa, pollo grillado, croûtons dorados, queso parmesano y aderezo Caesar casero.</p><div class="dish-price">$12.000</div></div></article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Sección desplegable: Bebidas sin alcohol (3) -->
+      <section class="accordion" aria-labelledby="toggle-sin-alcohol">
+        <button id="toggle-sin-alcohol" class="accordion-toggle" type="button" aria-expanded="false" aria-controls="panel-sin-alcohol">Bebidas sin alcohol</button>
+        <div id="panel-sin-alcohol" class="accordion-panel" role="region" aria-labelledby="toggle-sin-alcohol">
+          <div class="dish-list">
+            <article class="dish-card has-inset" style="--photo-position: 50% 50%; --photo-zoom: 1; --photo-shift-x: 0px; --photo-shift-y: 0px; --photo-radius: 12px; --photo-bg: rgba(247, 235, 221, 0.2);"><div class="dish-media"><img src="Fotos/Bebidas%20NO%20cafe/agua%20con%20sin%20gas.webp" alt="Botella de agua con y sin gas"/></div><div class="dish-body"><h3 class="dish-name">Agua con o sin gas</h3><div class="dish-price">$3.000</div></div></article>
+            <article class="dish-card has-inset" style="--photo-position: 50% 50%; --photo-zoom: 1; --photo-shift-x: 0px; --photo-shift-y: 0px; --photo-radius: 12px; --photo-bg: rgba(247, 235, 221, 0.2);"><div class="dish-media"><img src="Fotos/Bebidas%20NO%20cafe/agua%20saborizada%20aquarius.webp" alt="Botella de agua saborizada"/></div><div class="dish-body"><h3 class="dish-name">Agua saborizada</h3><p class="dish-desc">Sabores: Pera, uva y pomelo.</p><div class="dish-price">$3.200</div></div></article>
+            <article class="dish-card has-inset" style="--photo-position: 50% 50%; --photo-zoom: 1; --photo-shift-x: 0px; --photo-shift-y: 0px; --photo-radius: 12px; --photo-bg: rgba(247, 235, 221, 0.2);"><div class="dish-media"><img src="Fotos/Bebidas%20NO%20cafe/gaseosa%20linea%20cola.webp" alt="Botella de gaseosa línea Coca"/></div><div class="dish-body"><h3 class="dish-name">Gaseosa linea coca</h3><p class="dish-desc">Coca Cola, Sprite o Fanta</p><div class="dish-price">$3.800</div></div></article>
+            <article class="dish-card no-image"><div class="dish-body"><h3 class="dish-name">Licuados</h3><p class="dish-desc">Elección de una o 2 frutas.</p><div class="dish-price">$6.000</div></div></article>
+            <article class="dish-card no-image"><div class="dish-body"><h3 class="dish-name">Exprimido de Naranja</h3><p class="dish-desc">Naranja natural exprimida.</p><div class="dish-price">$5.500</div></div></article>
+            <article class="dish-card no-image"><div class="dish-body"><h3 class="dish-name">Limonada</h3><p class="dish-desc">Limón, menta fresca y jengibre.</p><div class="dish-price">$5.500</div></div></article>
+            <article class="dish-card has-inset" style="--photo-position: 50% 71%; --photo-zoom: 1; --photo-shift-x: 0px; --photo-shift-y: 0px; --photo-radius: 12px; --photo-bg: rgba(247, 235, 221, 0.2);"><div class="dish-media"><img src="Fotos/Bebidas%20NO%20cafe/limonada%20de%20frutos%20rojos.jpg" alt="Limonada de frutos rojos"/></div><div class="dish-body"><h3 class="dish-name">Limonada de Frutos Rojos</h3><p class="dish-desc">Limón, frutos rojos y miel.</p><div class="dish-price">$5.000</div></div></article>
+            <article class="dish-card no-image"><div class="dish-body"><h3 class="dish-name">Passión</h3><p class="dish-desc">Maracuyá, lima, naranja y jengibre.</p><div class="dish-price">$5.500</div></div></article>
+            <article class="dish-card has-inset" style="--photo-position: 50% 60%; --photo-zoom: 1; --photo-shift-x: 0px; --photo-shift-y: 0px; --photo-radius: 12px; --photo-bg: rgba(247, 235, 221, 0.2);"><div class="dish-media"><img src="Fotos/Bebidas%20NO%20cafe/Pomelada.jpg" alt="Vaso de pomelada con hielo"/></div><div class="dish-body"><h3 class="dish-name">Pomelada</h3><p class="dish-desc">Pomelo rosado, agua con gas, hielo y almíbar.</p><div class="dish-price">$5.000</div></div></article>
+            <article class="dish-card has-inset" style="--photo-position: 50% 50%; --photo-zoom: 1; --photo-shift-x: 0px; --photo-shift-y: 0px; --photo-radius: 12px; --photo-bg: rgba(247, 235, 221, 0.2);"><div class="dish-media"><img src="Fotos/Bebidas%20NO%20cafe/smoothie%20de%20anana.jpg" alt="Smoothie de ananá"/></div><div class="dish-body"><h3 class="dish-name">Smoothie de Ananá</h3><div class="dish-price">$6.500</div></div></article>
+            <article class="dish-card has-inset" style="--photo-position: 50% 67%; --photo-zoom: 1; --photo-shift-x: 0px; --photo-shift-y: 0px; --photo-radius: 12px; --photo-bg: rgba(247, 235, 221, 0.2);"><div class="dish-media"><img src="Fotos/Bebidas%20NO%20cafe/smoothie%20de%20frutilla.jpg" alt="Smoothie de frutilla"/></div><div class="dish-body"><h3 class="dish-name">Smoothie de Frutilla</h3><div class="dish-price">$6.500</div></div></article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Sección desplegable: Tragos (7) -->
+      <section class="accordion" aria-labelledby="toggle-tragos">
+        <button id="toggle-tragos" class="accordion-toggle" type="button" aria-expanded="false" aria-controls="panel-tragos">Tragos</button>
+        <div id="panel-tragos" class="accordion-panel" role="region" aria-labelledby="toggle-tragos">
+          <div class="dish-list">
+            <article class="dish-card has-inset" style="--photo-position: 50% 50%; --photo-zoom: 1; --photo-shift-x: 0px; --photo-shift-y: 0px; --photo-radius: 12px; --photo-bg: rgba(247, 235, 221, 0.2);">
+              <div class="dish-media"><img src="Fotos/Bebidas%20NO%20cafe/CORONA.webp" alt="Botella de Corona"/></div>
+              <div class="dish-body"><h3 class="dish-name">Corona 330ml</h3><div class="dish-price">$5.200</div></div>
+            </article>
+            <article class="dish-card has-inset" style="--photo-position: 50% 50%; --photo-zoom: 1; --photo-shift-x: 0px; --photo-shift-y: 0px; --photo-radius: 12px; --photo-bg: rgba(247, 235, 221, 0.2);">
+              <div class="dish-media"><img src="Fotos/Bebidas%20NO%20cafe/andes247.webp" alt="Lata de Andes 24/7"/></div>
+              <div class="dish-body"><h3 class="dish-name">Patagonia 24/7</h3><div class="dish-price">$5.800</div></div>
+            </article>
+            <article class="dish-card has-inset" style="--photo-position: 50% 50%; --photo-zoom: 1; --photo-shift-x: 0px; --photo-shift-y: 0px; --photo-radius: 12px; --photo-bg: rgba(247, 235, 221, 0.2);">
+              <div class="dish-media"><img src="Fotos/Bebidas%20NO%20cafe/fernet%20branca.webp" alt="Vaso con Fernet Branca"/></div>
+              <div class="dish-body"><h3 class="dish-name">Fernet branca con Coca Cola</h3><div class="dish-price">$8.600</div></div>
+            </article>
+            <article class="dish-card has-inset" style="--photo-position: 50% 71%; --photo-zoom: 1; --photo-shift-x: 0px; --photo-shift-y: 0px; --photo-radius: 12px; --photo-bg: rgba(247, 235, 221, 0.2);">
+              <div class="dish-media"><img src="Fotos/Bebidas%20NO%20cafe/gin%20de%20frutos%20rojos.jpg" alt="Gin de frutos rojos"/></div>
+              <div class="dish-body"><h3 class="dish-name">Gin de frutos rojos</h3><div class="dish-price">$8.500</div></div>
+            </article>
+            <article class="dish-card has-inset" style="--photo-position: 50% 32%; --photo-zoom: 1; --photo-shift-x: 0px; --photo-shift-y: 0px; --photo-radius: 12px; --photo-bg: rgba(247, 235, 221, 0.2);">
+              <div class="dish-media"><img src="Fotos/Bebidas%20NO%20cafe/Gin%20de%20hibiscus.jpg" alt="Gin de hibiscus"/></div>
+              <div class="dish-body"><h3 class="dish-name">Gin de hibiscus</h3><div class="dish-price">$8.500</div></div>
+            </article>
+            <article class="dish-card has-inset" style="--photo-position: 50% 17%; --photo-zoom: 1; --photo-shift-x: 0px; --photo-shift-y: 0px; --photo-radius: 12px; --photo-bg: rgba(247, 235, 221, 0.2);">
+              <div class="dish-media"><img src="Fotos/Bebidas%20NO%20cafe/gin%20de%20lima.jpg" alt="Gin de lima"/></div>
+              <div class="dish-body"><h3 class="dish-name">Gin de lima</h3><div class="dish-price">$8.500</div></div>
+            </article>
+            <article class="dish-card has-inset" style="--photo-position: 50% 74%; --photo-zoom: 1; --photo-shift-x: 0px; --photo-shift-y: 0px; --photo-radius: 12px; --photo-bg: rgba(247, 235, 221, 0.2);">
+              <div class="dish-media"><img src="Fotos/Bebidas%20NO%20cafe/aperol%20de%20naranja.jpg" alt="Copa de Aperol de naranja"/></div>
+              <div class="dish-body"><h3 class="dish-name">Aperol</h3><div class="dish-price">$9.000</div></div>
+            </article>
+            <article class="dish-card has-inset" style="--photo-position: 50% 65%; --photo-zoom: 1; --photo-shift-x: 0px; --photo-shift-y: 0px; --photo-radius: 12px; --photo-bg: rgba(247, 235, 221, 0.2);">
+              <div class="dish-media"><img src="Fotos/Bebidas%20NO%20cafe/vermu.jpg" alt="Copa de vermú"/></div>
+              <div class="dish-body"><h3 class="dish-name">Vermú</h3><div class="dish-price">$8.000</div></div>
+            </article>
+            <article class="dish-card has-inset" style="--photo-position: 50% 50%; --photo-zoom: 1; --photo-shift-x: 0px; --photo-shift-y: 0px; --photo-radius: 12px; --photo-bg: rgba(247, 235, 221, 0.2);">
+              <div class="dish-media"><img src="Fotos/Bebidas%20NO%20cafe/Negroni.jpg" alt="Vaso de Negroni"/></div>
+              <div class="dish-body"><h3 class="dish-name">Negroni</h3><div class="dish-price">$9.000</div></div>
+            </article>
+            <article class="dish-card has-inset" style="--photo-position: 50% 50%; --photo-zoom: 1; --photo-shift-x: 0px; --photo-shift-y: 0px; --photo-radius: 12px; --photo-bg: rgba(247, 235, 221, 0.2);">
+              <div class="dish-media"><img src="Fotos/Bebidas%20NO%20cafe/campari.webp" alt="Copa de Campari"/></div>
+              <div class="dish-body"><h3 class="dish-name">Campari</h3><div class="dish-price">$8.500</div></div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Sección desplegable: Postres (4) -->
+      <section class="accordion" aria-labelledby="toggle-postres">
+        <button id="toggle-postres" class="accordion-toggle" type="button" aria-expanded="false" aria-controls="panel-postres">Postres</button>
+        <div id="panel-postres" class="accordion-panel" role="region" aria-labelledby="toggle-postres">
+          <div class="dish-list">
+            <article class="dish-card no-image"><div class="dish-body"><h3 class="dish-name">Cheesecake</h3><p class="dish-desc">Con salsa de frutos rojos.</p><div class="dish-price">$5.900</div></div></article>
+            <article class="dish-card no-image"><div class="dish-body"><h3 class="dish-name">Brownie</h3><p class="dish-desc">Con helado.</p><div class="dish-price">$5.500</div></div></article>
+            <article class="dish-card no-image"><div class="dish-body"><h3 class="dish-name">Flan Casero</h3><p class="dish-desc">Con dulce de leche y crema.</p><div class="dish-price">$5.600</div></div></article>
+            <article class="dish-card no-image"><div class="dish-body"><h3 class="dish-name">Tiramisú</h3><p class="dish-desc">Clásico italiano.</p><div class="dish-price">$5.000</div></div></article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <img src="Fotos/1.png" alt="Cafetería Lelita" class="footer-logo" />
+        </div>
+        <div class="footer-hours" aria-label="Horarios de atención">
+          <h2 class="footer-heading">Horarios</h2>
+          <p>Lunes a viernes de 8 a 20 hrs</p>
+          <p>Sábados y domingos de 9 a 20 hrs</p>
+        </div>
+        <div class="footer-social" aria-label="Redes sociales">
+          <p class="footer-social-title">Seguinos también en nuestras redes sociales</p>
+          <div class="social-links" role="list">
+            <a class="social-link" href="https://www.instagram.com/lelitacafe/" target="_blank" rel="noopener noreferrer" aria-label="Instagram de Lelita">
+              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path d="M7 3h10a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V7a4 4 0 0 1 4-4zm0 2a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2H7zm5 3.5A4.5 4.5 0 1 1 7.5 13 4.5 4.5 0 0 1 12 8.5zm0 2A2.5 2.5 0 1 0 14.5 13 2.5 2.5 0 0 0 12 10.5zm5.35-4.35a1.15 1.15 0 1 1-1.15-1.15 1.15 1.15 0 0 1 1.15 1.15z"></path>
+              </svg>
+            </a>
+            <a class="social-link" href="https://www.tiktok.com/@lelitacafe" target="_blank" rel="noopener noreferrer" aria-label="TikTok de Lelita">
+              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path d="M16.25 6.4c1.04 0.8 2.3 1.27 3.62 1.28v2.6a6.6 6.6 0 0 1-3.82-1.22v5.5a5.25 5.25 0 1 1-5.25-5.25c0.27 0 0.54 0.02 0.8 0.07v2.6a2.65 2.65 0 1 0 1.68 2.48V3.5h2.97c0.08 1.07 0.61 2.04 1.5 2.9z"></path>
+              </svg>
+            </a>
+          </div>
+        </div>
+        <div class="footer-meta">
+          <p>Carta digital hecha por <span class="footer-credit">De Caso Marketing</span></p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
